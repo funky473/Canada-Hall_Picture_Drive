@@ -2,11 +2,11 @@ export default function SuccessView({ onUploadMore }) {
   return (
     <section className="step">
       <div className="card success-card">
-        <div className="success-anim">🎉</div>
-        <h2>All done!</h2>
-        <p>Your memories have been saved. Thank you for sharing your night with Canada Hall!</p>
+        <div className="success-anim">🏅</div>
+        <h2>Media submitted!</h2>
+        <p>Your files have been added to the UWI Guild STA media drive. Thank you for contributing to UWI Games 2026!</p>
         <p className="success-note">
-          <em>The highlight video will be compiled and shared soon. ✨</em>
+          <em>The highlight reel will be compiled and shared soon. 🎬</em>
         </p>
         <button className="btn btn-primary btn-large" onClick={onUploadMore}>
           Upload more files

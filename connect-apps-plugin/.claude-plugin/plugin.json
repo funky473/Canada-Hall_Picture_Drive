@@ -1,0 +1,30 @@
+{
+  "name": "connect-apps",
+  "displayName": "Connect Apps — GitHub & Firebase",
+  "version": "1.0.0",
+  "description": "MCP servers that give Claude access to GitHub repos and Firebase/Firestore",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "github_token": {
+      "type": "string",
+      "title": "GitHub Personal Access Token",
+      "description": "Create one at github.com/settings/tokens with the 'repo' scope",
+      "sensitive": true,
+      "required": true
+    },
+    "firebase_project_id": {
+      "type": "string",
+      "title": "Firebase Project ID",
+      "description": "Found in Firebase Console → Project Settings",
+      "required": true
+    },
+    "firebase_api_key": {
+      "type": "string",
+      "title": "Firebase Web API Key",
+      "description": "Found in Firebase Console → Project Settings → Web API Key",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

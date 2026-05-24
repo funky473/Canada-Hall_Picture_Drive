@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/github-mcp.js"],
+      "env": {
+        "GITHUB_TOKEN": "${user_config.github_token}"
+      }
+    },
+    "firebase": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/firebase-mcp.js"],
+      "env": {
+        "FIREBASE_PROJECT_ID": "${user_config.firebase_project_id}",
+        "FIREBASE_API_KEY": "${user_config.firebase_api_key}"
+      }
+    }
+  }
+}

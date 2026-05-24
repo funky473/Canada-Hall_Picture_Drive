@@ -252,36 +252,29 @@ export default function App() {
 
       <div className="page-wrap">
         <header className="site-header">
-          <div className="hall-logos">
-            <img
-              src="https://firebasestorage.googleapis.com/v0/b/val-dinner.firebasestorage.app/o/logo%2FWhatsApp_Image_2026-03-21_at_2.47.55_PM-removebg-preview.png?alt=media&token=68c02ba3-b47c-4370-8286-1ddbbec345b5"
-              alt="Canada Hall"
-              className="hall-logo"
-            />
-            <span className="hall-logo-divider">✦</span>
-            <img
-              src="https://firebasestorage.googleapis.com/v0/b/val-dinner.firebasestorage.app/o/logo%2FWhatsApp_Image_2026-03-21_at_2.47.55_PM__1_-removebg-preview.png?alt=media&token=94780395-d6f2-4563-b846-bdc02c2e7c21"
-              alt="Freedom Hall"
-              className="hall-logo"
-            />
+          <div className="guild-logo-wrap">
+            <img src="/guild-logo.png" alt="UWI Guild of Students STA" className="guild-logo" />
           </div>
           <div className="header-badge">
             <span className="badge-dot" />
-            Canada Hall &amp; Freedom Hall · UWI St. Augustine
+            UWI Guild STA · Official Media Drive
           </div>
           <h1 className="site-title">
-            <span className="title-script">Valedictory Dinner</span>
-            <span className="title-year">2026</span>
+            <span className="title-main">Guild Media Drive</span>
+            <span className="title-year">UWI Games 2026</span>
           </h1>
           <p className="site-sub">
-            A joint celebration of Canada Hall and Freedom Hall — two halls,
-            one unforgettable night. Upload your photos &amp; videos to be
-            featured in our highlight reel.
+            The official UWI Guild STA media collection for UWI Games 2026.
+            Upload your photos and videos.
           </p>
-          <div className="hall-tags">
-            <span className="hall-tag hall-canada">🏛 Canada Hall</span>
-            <span className="hall-tag hall-freedom">🏛 Freedom Hall</span>
+          <div className="games-tags">
+            <span className="games-tag tag-blue">📸 Photos</span>
+            <span className="games-tag tag-green">🎬 Videos</span>
+            <span className="games-tag tag-yellow">🏅 All Sports</span>
           </div>
+          <a href="/" className="view-gallery-btn">
+            🖼 Back to Gallery
+          </a>
         </header>
 
         {step === 'upload' && (
@@ -306,7 +299,7 @@ export default function App() {
         {step === 'success' && <SuccessView onUploadMore={resetUpload} />}
 
         <footer className="site-footer">
-          <p>🎓 Canada Hall &amp; Freedom Hall · UWI St. Augustine · Valedictory Dinner 2026</p>
+          <p>🏅 UWI Guild STA Media Drive · UWI Games 2026 · St. Augustine</p>
         </footer>
       </div>
 
